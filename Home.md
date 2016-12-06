@@ -1,2 +1,2 @@
-* [SPDO BDD](https://github.com/Stive1987/Bel-CMS/wiki/SPDO)
-* [Fonction Commun](https://github.com/Stive1987/Bel-CMS/wiki/Common)
+* [SPDO BDD](https://github.com/BEL-CMS/Bel-CMS/wiki/SPDO)
+* [Fonction Commun](https://github.com/BEL-CMS/Bel-CMS/wiki/Common)
